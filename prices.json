@@ -1,0 +1,285 @@
+{
+ "about": "FuelFinder fuel prices for Africa. Prices are per litre in local currency. type: official = set by the government (the pump price), max = government maximum (stations may charge less), reference = company prices observed in one city, average = typical price in a deregulated market. Edit a country's numbers and 'updated' date when prices change.",
+ "rates_date": "2026-12-29",
+ "rates_fallback_per_eur": {
+  "MAD": 10.9513,
+  "DZD": 149.5108,
+  "TND": 3.3269,
+  "LYD": 6.9607,
+  "EGP": 57.4722,
+  "XOF": 655.957,
+  "XAF": 655.957,
+  "KES": 138.6454,
+  "TZS": 2997.4588,
+  "ZAR": 19.0307,
+  "NGN": 1486.6604,
+  "GHS": 12.7761,
+  "MUR": 50.7265
+ },
+ "countries": {
+  "MA": {
+   "currency": "MAD",
+   "type": "reference",
+   "city": "Casablanca",
+   "updated": "2026-12-16",
+   "source": "Le360, 16 Dec 2026",
+   "brands": {
+    "afriquia": {
+     "name": "Afriquia",
+     "match": "afriquia",
+     "diesel": 15.2,
+     "sp95": 14.09
+    },
+    "totalenergies": {
+     "name": "TotalEnergies",
+     "match": "total",
+     "diesel": 15.69,
+     "sp95": 14.29
+    },
+    "shell": {
+     "name": "Shell",
+     "match": "shell|vivo",
+     "diesel": 15.2,
+     "sp95": 14.29
+    },
+    "winxo": {
+     "name": "Winxo",
+     "match": "winxo",
+     "diesel": 15.17,
+     "sp95": 14.06
+    },
+    "petromin": {
+     "name": "Petromin Oils",
+     "match": "petromin",
+     "diesel": 15.2,
+     "sp95": 14.29
+    }
+   },
+   "prices": {
+    "diesel": 15.2,
+    "sp95": 14.29
+   }
+  },
+  "EH": {
+   "same_as": "MA"
+  },
+  "DZ": {
+   "currency": "DZD",
+   "type": "official",
+   "updated": "2026-01-01",
+   "source": "Ministry of Hydrocarbons (Naftal prices from 1 Jan 2026)",
+   "prices": {
+    "sp95": 47.0,
+    "diesel": 31.0,
+    "lpg": 12.0
+   }
+  },
+  "TN": {
+   "currency": "TND",
+   "type": "official",
+   "updated": "2026-11-18",
+   "source": "Official subsidised prices (no change planned for 2027)",
+   "prices": {
+    "sp95": 2.525,
+    "diesel": 2.205
+   }
+  },
+  "LY": {
+   "currency": "LYD",
+   "type": "official",
+   "updated": "2026-02-09",
+   "source": "State-fixed price",
+   "prices": {
+    "sp95": 0.15,
+    "diesel": 0.15
+   }
+  },
+  "EG": {
+   "currency": "EGP",
+   "type": "official",
+   "updated": "2026-12-10",
+   "source": "Ministry of Petroleum, 10 Dec 2026",
+   "prices": {
+    "sp92": 24.5,
+    "sp95": 26.5,
+    "diesel": 22.5
+   }
+  },
+  "SN": {
+   "currency": "XOF",
+   "type": "max",
+   "updated": "2026-08-15",
+   "source": "Government of Senegal, 15 Aug 2026",
+   "prices": {
+    "sp95": 990,
+    "diesel": 755
+   }
+  },
+  "CI": {
+   "currency": "XOF",
+   "type": "max",
+   "updated": "2026-12-01",
+   "source": "Ministry of Mines, Petroleum and Energy, December 2026",
+   "prices": {
+    "sp95": 905,
+    "diesel": 725
+   }
+  },
+  "ML": {
+   "currency": "XOF",
+   "type": "max",
+   "updated": "2026-03-28",
+   "source": "Price ceilings from 28 Mar 2026",
+   "prices": {
+    "sp95": 875,
+    "diesel": 940
+   }
+  },
+  "BF": {
+   "currency": "XOF",
+   "type": "official",
+   "updated": "2026-08-10",
+   "source": "Government of Burkina Faso (super 91 unchanged, diesel from 10 Aug 2026)",
+   "prices": {
+    "sp95": 850,
+    "diesel": 750
+   }
+  },
+  "NE": {
+   "currency": "XOF",
+   "type": "official",
+   "updated": "2026-08-15",
+   "source": "Niamey price, August 2026",
+   "prices": {
+    "sp95": 499
+   }
+  },
+  "BJ": {
+   "currency": "XOF",
+   "type": "official",
+   "updated": "2026-05-27",
+   "source": "Price from 27 May 2026",
+   "prices": {
+    "sp95": 725,
+    "diesel": 750
+   }
+  },
+  "TG": {
+   "currency": "XOF",
+   "type": "official",
+   "updated": "2026-09-11",
+   "source": "Interministerial order of 10 Sep 2026",
+   "prices": {
+    "sp95": 817,
+    "diesel": 766
+   }
+  },
+  "GW": {
+   "currency": "XOF",
+   "type": "official",
+   "updated": "2026-08-15",
+   "source": "August 2026",
+   "prices": {
+    "sp95": 899
+   }
+  },
+  "CM": {
+   "currency": "XAF",
+   "type": "official",
+   "updated": "2026-12-01",
+   "source": "CSPH, unchanged at the pump in December 2026",
+   "prices": {
+    "sp95": 840,
+    "diesel": 828
+   }
+  },
+  "TD": {
+   "currency": "XAF",
+   "type": "official",
+   "city": "N'Djamena",
+   "updated": "2026-08-05",
+   "source": "N'Djamena reference price",
+   "prices": {
+    "sp95": 700
+   }
+  },
+  "KE": {
+   "currency": "KES",
+   "type": "max",
+   "city": "Nairobi",
+   "updated": "2026-12-15",
+   "source": "EPRA, 15 Dec 2026 - 14 Jan 2027",
+   "prices": {
+    "sp95": 223.96,
+    "diesel": 224.76
+   }
+  },
+  "TZ": {
+   "currency": "TZS",
+   "type": "max",
+   "city": "Dar es Salaam",
+   "updated": "2026-12-02",
+   "source": "EWURA, December 2026",
+   "prices": {
+    "sp95": 3608,
+    "diesel": 3926
+   }
+  },
+  "ZA": {
+   "currency": "ZAR",
+   "type": "official",
+   "city": "Inland (Gauteng)",
+   "updated": "2026-12-02",
+   "source": "Department of Mineral and Petroleum Resources, 2 Dec 2026 (diesel: wholesale price, pumps differ; coast about R0.87 cheaper)",
+   "prices": {
+    "sp95": 26.72,
+    "diesel": 30.65
+   }
+  },
+  "NG": {
+   "currency": "NGN",
+   "type": "average",
+   "city": "Lagos",
+   "updated": "2026-12-14",
+   "source": "NNPC Lagos pump price, 14 Dec 2026",
+   "prices": {
+    "sp95": 1149
+   }
+  },
+  "GH": {
+   "currency": "GHS",
+   "type": "reference",
+   "city": "Accra",
+   "updated": "2026-12-16",
+   "source": "Company prices, 16 Dec 2026",
+   "brands": {
+    "staroil": {
+     "name": "Star Oil",
+     "match": "star ?oil",
+     "diesel": 16.97,
+     "sp95": 12.77
+    },
+    "goil": {
+     "name": "GOIL",
+     "match": "goil",
+     "diesel": 17.28,
+     "sp95": 13.8
+    }
+   },
+   "prices": {
+    "diesel": 17.1,
+    "sp95": 13.3
+   }
+  },
+  "MU": {
+   "currency": "MUR",
+   "type": "official",
+   "updated": "2026-09-29",
+   "source": "Petroleum Pricing Committee, 29 Sep 2026",
+   "prices": {
+    "sp95": 77.7,
+    "diesel": 78.35
+   }
+  }
+ }
+}
