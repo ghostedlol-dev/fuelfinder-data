@@ -1,0 +1,32 @@
+name: Update Africa station lists
+
+on:
+  schedule:
+    - cron: '17 3 * * 1'   # every Monday at 03:17 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  stations:
+    runs-on: ubuntu-latest
+    timeout-minutes: 300
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+
+      - name: Download stations from OpenStreetMap
+        run: node fetch-stations.mjs
+
+      - name: Save the new lists
+        run: |
+          git config user.name "fuelfinder-bot"
+          git config user.email "fuelfinder-bot@users.noreply.github.com"
+          git add stations
+          git diff --cached --quiet && echo "No changes" && exit 0
+          git commit -m "Update Africa station lists"
+          git push
